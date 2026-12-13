@@ -17,4 +17,6 @@ always masturbate to live, consenting platforms
 
 having children too far from poor is how empathy is drained from society.
 
+consent doesn't truly exist without universal basic income
+
 thank you
